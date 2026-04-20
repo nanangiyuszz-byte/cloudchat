@@ -1,5 +1,9 @@
+cat <<EOF > vercel.json
 {
+  "framework": "vite",
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    { "source": "/(.*)", "destination": "/" }
   ]
 }
+EOF
+
